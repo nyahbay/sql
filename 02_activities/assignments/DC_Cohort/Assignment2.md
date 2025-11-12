@@ -55,6 +55,19 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 
 ```
 Your answer...
+
+Type 1: This version will overwrite. 
+
+table: CUSTOMER_ADDRESS
+customer_id, address_line1, address_line2, city, province, country, postal_code, date_updated
+
+
+Type 2: This version will retain changes
+
+table: CUSTOMER_ADDRESS
+address_id, customer_id, address_line1, address_line2, city, province, country, postal_code, effective_start_date, effective_end_date, is_current
+
+effective_end_date would be nullable. 
 ```
 
 ***
@@ -184,4 +197,10 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 ```
 Your thoughts...
+
+Vicki Boykis’s “Neural nets are just people all the way down” discusses the ethical reality behind AI and reveals how deeply human bias and labour are embedded in our automated systems. Mainly, it challenges the idea that AI operates independently of people. The neural networks that power image recognition, language models, and other AI systems are trained on datasets built by humans, often through invisible, underpaid labour such as Amazon Mechanical Turk. This raises ethical concerns about exploitation and fairness. The  “intelligence” of machines is dependent on the repetitive, poorly compensated work of a global labour force that is largely unacknowledged.
+
+There are also biases encoded into these systems. Each labelled image or structured dataset reflects the perspectives, assumptions, and cultural frameworks of the people who created it. From language datasets like WordNet to visual datasets like ImageNet, human subjectivity shapes how models interpret the world. As Boykis demonstrates in the essay, this introduces systematic bias into AI outputs, especially when these datasets are used to build facial recognition tools or large language models. The result is the amplification of stereotypes and social inequalities through algorithms that are perceived as objective.
+
+The essay also highlights a deeper ethical issue: society’s dependence on opaque technological systems built atop unseen human contributions. As language models and generative AI become larger, they inherit and scale these same biases and labour dynamics. Content moderation, dataset curation, and model alignment still rely on human effort, creating a cycle of hidden, underpaid work and moral responsibility. Boykis shows that AI isn’t truly artificial but also human. Its creation depends on people and raises issues of fairness, responsibility, and how technology should be used.
 ```
